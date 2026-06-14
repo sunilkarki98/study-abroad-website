@@ -46,7 +46,7 @@ export default function LowestRateSection() {
                             className="group relative flex flex-col items-center overflow-hidden rounded-xl bg-white px-6 pb-8 pt-6 text-center shadow-sm transition-shadow hover:shadow-md"
                         >
                             {/* Card Content — blurs on hover */}
-                            <div className="transition-all duration-300 group-hover:blur-sm group-hover:opacity-60">
+                            <div className="transition-all duration-300 group-hover:blur-[2px] group-hover:opacity-75">
                                 {/* Illustration */}
                                 <div className="mb-5 flex h-36 w-36 items-center justify-center mx-auto">
                                     <img
@@ -78,11 +78,9 @@ export default function LowestRateSection() {
 
                             {/* Hover Arrow Overlay */}
                             <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                                <div className="flex h-14 w-14 items-center justify-center rounded-full bg-brand-orange shadow-lg">
-                                    <svg className="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                                    </svg>
-                                </div>
+                                <svg className="h-12 w-12 text-brand-orange drop-shadow-md" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                                </svg>
                             </div>
                         </a>
                     ))}
